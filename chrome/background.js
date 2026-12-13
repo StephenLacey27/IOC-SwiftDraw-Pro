@@ -101,7 +101,7 @@ const osintUrls = {
     "mxtoolbox":      "https://mxtoolbox.com/",
     "thatsthem":      "https://thatsthem.com/search?q={IOC}",
     "threatconnect":  "https://app.threatconnect.com/",
-    "usersearch":     "https://usersearch.org/"
+    "usersearch":     "https://usersearch.com/"
   },
   "Sandbox": {
     "anyrun":         "https://app.any.run/",
